@@ -17,5 +17,24 @@ To write a Python program that evaluates and prints the results of boolean and a
 ## 💻 Program
 Add Code here
 
+```
+a = (0 == True)
+
+b = (False== False)
+
+c = True + True
+
+d = False + 9
+ 
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
+```
+
 ## Output
+
+<img width="268" height="144" alt="{6885C184-68C1-48E9-AC41-0F9FA3691901}" src="https://github.com/user-attachments/assets/5d57a391-b112-47d2-8c45-adf0904cafde" />
+
 ## Result
+Thus the program execute successfully
